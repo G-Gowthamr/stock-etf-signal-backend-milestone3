@@ -159,15 +159,6 @@ Milestone 3 Implementation includes:
 
 ---
 
-## 👨‍💻 Author
-
-**Gowtham R**
-Pre-Final Year Engineering Student
-CMR Institute of Technology
-Specialization: AI & Data Engineering
-
----
-
 ## 🧭 .gitignore
 
 Create a `.gitignore` file and add:
@@ -179,5 +170,3 @@ __pycache__/
 data/raw/
 data/processed/
 ```
-
----
